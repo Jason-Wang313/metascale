@@ -1,0 +1,6 @@
+{
+  "model": "mistralai/mistral-7b-instruct-v0.3",
+  "sha256": "3c9a1e4ad9e13338dc7350acfd6ee6e7806144f5b920559e72a7c08784cc0bf0",
+  "timestamp": "2026-03-31T22:06:33Z",
+  "n_questions": 50
+}

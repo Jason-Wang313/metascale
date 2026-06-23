@@ -1,0 +1,6 @@
+{
+  "model": "nvidia/llama-3.1-nemotron-nano-8b-v1",
+  "sha256": "43f54e3ff7782ae27b7dfc2feeb4a59f5a4b66a442245a39b5c614551ff763da",
+  "timestamp": "2026-03-31T15:51:37Z",
+  "n_questions": 50
+}

@@ -1,0 +1,6 @@
+{
+  "model": "microsoft/phi-3-mini-128k-instruct",
+  "sha256": "adaa07fcb2a4a3d0180b69fdef57ba1f240a0f220f6ea0d5b83e13efd55b7ce2",
+  "timestamp": "2026-04-01T02:12:57Z",
+  "n_questions": 50
+}

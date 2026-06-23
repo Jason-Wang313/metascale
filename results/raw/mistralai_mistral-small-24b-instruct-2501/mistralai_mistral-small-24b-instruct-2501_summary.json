@@ -1,0 +1,13 @@
+{
+  "model": "mistralai/mistral-small-24b-instruct-2501",
+  "model_size_b": 24.0,
+  "timestamp": "2026-04-01T08:25:53Z",
+  "dimensions": {
+    "d2_error_detection": {
+      "total_records": 800,
+      "parse_success_rate": 1.0,
+      "accuracy": 0.0,
+      "mean_latency_ms": 0.0
+    }
+  }
+}

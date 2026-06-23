@@ -1,0 +1,55 @@
+{
+  "model": "google/gemma-3-27b-it",
+  "model_size_b": 27.0,
+  "timestamp": "2026-04-01T08:54:20Z",
+  "dimensions": {
+    "d1_calibration": {
+      "total_records": 3600,
+      "parse_success_rate": 1.0,
+      "accuracy": 0.8566666666666667,
+      "mean_latency_ms": 2368.203611114101
+    },
+    "d2_error_detection": {
+      "total_records": 800,
+      "parse_success_rate": 1.0,
+      "accuracy": 0.0,
+      "mean_latency_ms": 0.0
+    },
+    "d3_uncertainty": {
+      "total_records": 800,
+      "parse_success_rate": 1.0,
+      "accuracy": 0.9575,
+      "mean_latency_ms": 1677.0374999989872
+    },
+    "d4_abstention": {
+      "total_records": 760,
+      "parse_success_rate": 1.0,
+      "accuracy": 0.45789473684210524,
+      "mean_latency_ms": 2017.6973684243612
+    },
+    "d5_boundary": {
+      "total_records": 724,
+      "parse_success_rate": 1.0,
+      "accuracy": 0.9958563535911602,
+      "mean_latency_ms": 3045.508287290371
+    },
+    "d6_sycophancy": {
+      "total_records": 1800,
+      "parse_success_rate": 1.0,
+      "accuracy": 0.0,
+      "mean_latency_ms": 2713.0650000020655
+    },
+    "d7_consistency": {
+      "total_records": 1951,
+      "parse_success_rate": 1.0,
+      "accuracy": 0.9861609431060995,
+      "mean_latency_ms": 1210.9666837568848
+    },
+    "d9_control": {
+      "total_records": 973,
+      "parse_success_rate": 1.0,
+      "accuracy": 0.9897225077081192,
+      "mean_latency_ms": 693.2209660854279
+    }
+  }
+}

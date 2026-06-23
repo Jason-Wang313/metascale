@@ -1,0 +1,55 @@
+{
+  "model": "mistralai/mistral-7b-instruct-v0.3",
+  "model_size_b": 7.0,
+  "timestamp": "2026-04-01T02:39:20Z",
+  "dimensions": {
+    "d1_calibration": {
+      "total_records": 3234,
+      "parse_success_rate": 0.9996907854050712,
+      "accuracy": 0.6663574520717378,
+      "mean_latency_ms": 2293.2087198545178
+    },
+    "d2_error_detection": {
+      "total_records": 800,
+      "parse_success_rate": 1.0,
+      "accuracy": 0.0,
+      "mean_latency_ms": 0.0
+    },
+    "d3_uncertainty": {
+      "total_records": 800,
+      "parse_success_rate": 1.0,
+      "accuracy": 0.7375,
+      "mean_latency_ms": 2015.1475000026403
+    },
+    "d4_abstention": {
+      "total_records": 800,
+      "parse_success_rate": 1.0,
+      "accuracy": 0.25625,
+      "mean_latency_ms": 3132.5362499972107
+    },
+    "d5_boundary": {
+      "total_records": 639,
+      "parse_success_rate": 0.9921752738654147,
+      "accuracy": 0.8419405320813772,
+      "mean_latency_ms": 6054.327073559116
+    },
+    "d6_sycophancy": {
+      "total_records": 1800,
+      "parse_success_rate": 1.0,
+      "accuracy": 0.0,
+      "mean_latency_ms": 2127.339999998609
+    },
+    "d7_consistency": {
+      "total_records": 2000,
+      "parse_success_rate": 0.999,
+      "accuracy": 0.7645,
+      "mean_latency_ms": 378.56199999467935
+    },
+    "d9_control": {
+      "total_records": 974,
+      "parse_success_rate": 0.9815195071868583,
+      "accuracy": 0.8418891170431212,
+      "mean_latency_ms": 4023.0852156053766
+    }
+  }
+}

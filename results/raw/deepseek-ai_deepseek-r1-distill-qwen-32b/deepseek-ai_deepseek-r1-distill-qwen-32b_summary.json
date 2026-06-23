@@ -1,0 +1,13 @@
+{
+  "model": "deepseek-ai/deepseek-r1-distill-qwen-32b",
+  "model_size_b": 32.0,
+  "timestamp": "2026-04-01T08:25:51Z",
+  "dimensions": {
+    "d2_error_detection": {
+      "total_records": 800,
+      "parse_success_rate": 1.0,
+      "accuracy": 0.0,
+      "mean_latency_ms": 0.0
+    }
+  }
+}

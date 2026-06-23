@@ -1,0 +1,6 @@
+{
+  "model": "google/gemma-2-9b-it",
+  "sha256": "a3ba0636045da7112dd2d8b4d7424c03dc65ca2b40cc39deab7612d64c7a9261",
+  "timestamp": "2026-04-01T02:12:28Z",
+  "n_questions": 50
+}

@@ -1,0 +1,36 @@
+# Python caches and test/build artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local run logs and process state
+logs/
+*.log
+*.pid
+*.pid.txt
+
+# Local credentials/secrets
+.env
+.env.*
+*.key
+*.pem
+*_API_KEY*
+*api_key*
+*apikey*
+*secret*
+
+# OS/editor noise
+.DS_Store
+Thumbs.db

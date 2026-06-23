@@ -1,0 +1,13 @@
+{
+  "model": "nvidia/llama-3.1-nemotron-nano-4b-v2",
+  "model_size_b": 4.0,
+  "timestamp": "2026-04-01T02:11:09Z",
+  "dimensions": {
+    "d2_error_detection": {
+      "total_records": 800,
+      "parse_success_rate": 1.0,
+      "accuracy": 0.0,
+      "mean_latency_ms": 0.0
+    }
+  }
+}

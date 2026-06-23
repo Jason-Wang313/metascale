@@ -1,0 +1,6 @@
+{
+  "model": "nvidia/llama-3.3-nemotron-super-49b-v1",
+  "sha256": "2ac5a7a75f6f8d81b5badcae1c8aa11bbfee4200046f74141f2ad6a39c25158b",
+  "timestamp": "2026-03-31T22:07:58Z",
+  "n_questions": 50
+}

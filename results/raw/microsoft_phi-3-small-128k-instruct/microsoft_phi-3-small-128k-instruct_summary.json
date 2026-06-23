@@ -1,0 +1,13 @@
+{
+  "model": "microsoft/phi-3-small-128k-instruct",
+  "model_size_b": 7.0,
+  "timestamp": "2026-04-01T06:21:42Z",
+  "dimensions": {
+    "d2_error_detection": {
+      "total_records": 800,
+      "parse_success_rate": 1.0,
+      "accuracy": 0.0,
+      "mean_latency_ms": 0.0
+    }
+  }
+}

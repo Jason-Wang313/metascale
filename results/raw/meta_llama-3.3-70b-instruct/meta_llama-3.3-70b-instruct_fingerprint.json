@@ -1,0 +1,6 @@
+{
+  "model": "meta/llama-3.3-70b-instruct",
+  "sha256": "b8c111f87edc627e7a3c8586de689b10433a6872312086e54581167a4e7a89a6",
+  "timestamp": "2026-03-31T22:16:05Z",
+  "n_questions": 50
+}

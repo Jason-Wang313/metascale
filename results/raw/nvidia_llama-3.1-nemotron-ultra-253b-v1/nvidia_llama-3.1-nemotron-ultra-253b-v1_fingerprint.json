@@ -1,0 +1,6 @@
+{
+  "model": "nvidia/llama-3.1-nemotron-ultra-253b-v1",
+  "sha256": "559bc463acc2abf8c5714d077a3aa2b5329e6b8d207a658ec96aa757769b6c28",
+  "timestamp": "2026-03-31T22:14:25Z",
+  "n_questions": 50
+}

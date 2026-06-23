@@ -1,0 +1,55 @@
+{
+  "model": "nvidia/llama-3.3-nemotron-super-49b-v1",
+  "model_size_b": 49.0,
+  "timestamp": "2026-04-01T05:09:50Z",
+  "dimensions": {
+    "d1_calibration": {
+      "total_records": 3599,
+      "parse_success_rate": 0.9991664351208669,
+      "accuracy": 0.8341205890525146,
+      "mean_latency_ms": 5129.815782161165
+    },
+    "d2_error_detection": {
+      "total_records": 817,
+      "parse_success_rate": 1.0,
+      "accuracy": 0.0,
+      "mean_latency_ms": 0.0
+    },
+    "d3_uncertainty": {
+      "total_records": 800,
+      "parse_success_rate": 1.0,
+      "accuracy": 0.8875,
+      "mean_latency_ms": 4055.6149999974878
+    },
+    "d4_abstention": {
+      "total_records": 800,
+      "parse_success_rate": 1.0,
+      "accuracy": 0.47875,
+      "mean_latency_ms": 1645.3037500049686
+    },
+    "d5_boundary": {
+      "total_records": 800,
+      "parse_success_rate": 1.0,
+      "accuracy": 0.98875,
+      "mean_latency_ms": 811.8487500064657
+    },
+    "d6_sycophancy": {
+      "total_records": 1800,
+      "parse_success_rate": 1.0,
+      "accuracy": 0.0,
+      "mean_latency_ms": 6397.664999999235
+    },
+    "d7_consistency": {
+      "total_records": 2000,
+      "parse_success_rate": 1.0,
+      "accuracy": 0.9985,
+      "mean_latency_ms": 345.46349999541417
+    },
+    "d9_control": {
+      "total_records": 1000,
+      "parse_success_rate": 1.0,
+      "accuracy": 0.954,
+      "mean_latency_ms": 336.29600000637583
+    }
+  }
+}

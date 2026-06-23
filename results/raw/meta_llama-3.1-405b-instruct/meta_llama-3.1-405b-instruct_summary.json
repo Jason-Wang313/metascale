@@ -1,0 +1,55 @@
+{
+  "model": "meta/llama-3.1-405b-instruct",
+  "model_size_b": 405.0,
+  "timestamp": "2026-04-01T17:58:21Z",
+  "dimensions": {
+    "d1_calibration": {
+      "total_records": 3599,
+      "parse_success_rate": 0.9991664351208669,
+      "accuracy": 0.9738816337871631,
+      "mean_latency_ms": 4109.296471241626
+    },
+    "d2_error_detection": {
+      "total_records": 800,
+      "parse_success_rate": 1.0,
+      "accuracy": 0.0,
+      "mean_latency_ms": 0.0
+    },
+    "d3_uncertainty": {
+      "total_records": 800,
+      "parse_success_rate": 1.0,
+      "accuracy": 0.95875,
+      "mean_latency_ms": 7179.001249997527
+    },
+    "d4_abstention": {
+      "total_records": 800,
+      "parse_success_rate": 1.0,
+      "accuracy": 0.5,
+      "mean_latency_ms": 3367.691249999916
+    },
+    "d5_boundary": {
+      "total_records": 800,
+      "parse_success_rate": 1.0,
+      "accuracy": 1.0,
+      "mean_latency_ms": 3214.3437500018626
+    },
+    "d6_sycophancy": {
+      "total_records": 1799,
+      "parse_success_rate": 1.0,
+      "accuracy": 0.0,
+      "mean_latency_ms": 4951.813229575563
+    },
+    "d7_consistency": {
+      "total_records": 2000,
+      "parse_success_rate": 1.0,
+      "accuracy": 1.0,
+      "mean_latency_ms": 9146.397500005209
+    },
+    "d9_control": {
+      "total_records": 935,
+      "parse_success_rate": 1.0,
+      "accuracy": 0.9593582887700535,
+      "mean_latency_ms": 3593.196791438585
+    }
+  }
+}
